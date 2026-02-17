@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: rgb(58, 56, 56);
+    
+}
+.header{
+    color: #fff;
+    text-align: center;
+}
+.contener{
+    width: 80%;
+    margin: auto;
+    /* max-width: 600px; */
+}
+input{
+    width: 100%;
+    background-color: black;
+    border: none;
+    outline: none;
+    padding: 12px;
+    margin: 8px 0;
+    border-radius: 4px;
+    color: #fff;
+
+}
+input:focus{
+    transform: scale(1.05);
+}
+#total input{
+    width: 20%;
+
+}
+#button,.button{
+    width: 100%;
+    padding: 8px 12px;
+    background-color: rgb(162, 61, 209);
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+.header h2 ,p{
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+.serch-button{
+    display: flex;
+    justify-content: space-between;
+}
+
+#serchbuton,#serchbytitle,#serchcategory{
+    width: 45%;
+    padding: 8px 12px;
+    background-color: rgb(162, 61, 209);
+    border-radius: 8px;
+    border: none;
+    outline: none;
+
+}
+small::before{
+    content: 'Total : ';
+    color: #fff;
+    /* background-color: #703535; */
+    margin-left: 6px;
+}
+button{
+    cursor: pointer;
+}
+#headtable{
+    text-transform: uppercase;
+}
+
+td{
+    color: #fff;
+    padding: 6px 4px;
+}
+table{
+    width: 100%;
+    text-align: center;
+    
+}
+#total_out{
+    color: #fff;
+    font-size: 1.2rem;
+    background-color: #703535;
+}
+.button{
+    margin: 5px 0;
+}

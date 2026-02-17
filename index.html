@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="contener">
+        <div class="header">
+            <h2>crud</h2>
+            <p>create and red and update and delet data</p>
+        </div>
+        <div class="input-data">
+            <input type="text" id="title" placeholder="title">
+            <div id="total">
+            <input onkeyup="getTotal()" type="number" id="price" placeholder="price">
+            <input onkeyup="getTotal()" type="number" id="taxos" placeholder="taxos">
+            <input onkeyup="getTotal()" type="number" id="ads" placeholder="ads">
+            <input onkeyup="getTotal()" type="number" id="discount" placeholder="discount">
+            <small id="total_out"></small>
+        </div>
+        <input type="text" id="count" placeholder="count">
+        <input type="text" id="category" placeholder="category">
+        <button type="submit" onclick="getTotal()" class="button" id="button_create">create</button>
+        </div>
+
+        <div class="show-data">
+           
+            <input type="text" placeholder="serch" onkeyup="serchData(this.value)" id="serch">
+            <div class="serch-button">
+                        <button type="submit" onclick="getserchmode(this.id)"  id="serchbytitle">Search By Title</button>
+                        <button type="submit" onclick="getserchmode(this.id)"  id="serchcategory">Search By Category</button>
+
+
+            </div>
+            <div id="deleteAll">
+                
+            </div>
+            <table >
+                <head>
+                    <tr id="headtable">
+                        <td >id</td>
+                        <td>title</td>
+                        <td>price</td>
+                        <td>taxes</td>
+                        <td>ads</td>
+                        <td>discount</td>
+                        <td>total</td>
+                        <td>category</td>
+                        <td>update</td>
+                        <td>delet</td>
+                    </tr>
+                </head>
+                <tbody id="Table">
+                    
+                </tbody>
+            </table>
+
+        </div>
+
+    </div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
